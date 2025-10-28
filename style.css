@@ -1,0 +1,288 @@
+/* ===== Global Style ===== */
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  background: linear-gradient(135deg, #a0a0a0, #e7e7e7);
+  font-family: 'Poppins', sans-serif;
+  color: white;
+}
+
+body {
+  padding-top: 75px;
+}
+
+/* ===== Navbar (Glass Effect — diperlebar & konsisten) ===== */
+.navbar {
+  position: fixed;
+  top: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 600px; /* sebelumnya 340px → diperlebar agar tampak seimbang */
+  height: 60px;
+  border-radius: 60px;
+  background: rgba(255, 255, 255, 0.15); /* sedikit lebih tegas */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.2);
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect ringan */
+.navbar:hover {
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.25);
+}
+
+/* Navbar list */
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 60px;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar links */
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+/* Warna dan efek saat hover atau aktif */
+.navbar a:hover,
+.navbar a.active {
+  color: #00a748;
+  font-weight: 600;
+  transform: translateY(-2px);
+}
+
+/* ===== Homepage Content ===== */
+.content {
+  max-width: 52vw;
+  margin-top: 30vh;
+  margin-left: 15vw;
+  text-align: left;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 1.9vw;
+  margin: 0;
+}
+
+.subtitle {
+  font-weight: 600;
+  font-style: italic;
+  font-size: 1.9vw;
+  margin: 0.5rem 0 1.2rem 0;
+}
+
+.divider {
+  width: 90%;
+  height: 2px;
+  border: none;
+  background: linear-gradient(to right, white, rgba(255, 255, 255, 0));
+  margin: 0 0 1.5rem 0;
+}
+
+.description {
+  font-weight: 500;
+  font-size: 1.1vw;
+  line-height: 1.6;
+  margin-bottom: 3rem;
+}
+
+/* ===== Glass Button ===== */
+.glass-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  width: 11vw;
+  height: 58px;
+  border-radius: 60px;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.15);
+  transition: all 0.3s ease;
+}
+
+.glass-button:hover {
+  box-shadow: 0 0 25px #0b5e2f;
+  color: #0b5e2f;
+  transform: translateY(-3px);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* ===== Recycle Image ===== */
+.recycle-img {
+  position: absolute;
+  top: 17vh;
+  left: 65vw;
+  width: 26vw;
+  height: auto;
+  margin-top: 8vh;
+  animation: float 5s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.section-content {
+  width: 920px;
+  margin: auto;
+  padding: 60px 0;
+}
+
+/* ===== About Page ===== */
+.about-section {
+  position: relative;
+  /* padding: 160px 200px 100px; */
+  color: #ffffff;
+}
+
+.about-title {
+  font-weight: 600;
+  font-size: 1.9vw;
+  margin: 0;
+  margin-bottom: 20px;
+}
+
+.about-description,
+.about-fact {
+  font-weight: 500;
+  font-size: 1.1vw;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  margin-top: 0;
+}
+
+/* ===== Shapes ===== */
+.about-shapes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.shape {
+  width: 200px;
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 22px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.shape:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.25);
+}
+
+.d-flex {
+  display: flex;
+}
+
+.align-items-start {
+  align-items: start;
+}
+
+.align-items-end {
+  align-items: end;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+.justify-content-center {
+  justify-content: center;
+}
+
+.justify-content-between {
+  justify-content: space-between;
+}
+
+.gap-1 {
+  gap: 5px;
+}
+
+.gap-2 {
+  gap: 10px;
+}
+
+.gap-3 {
+  gap: 15px;
+}
+
+.gap-4 {
+  gap: 20px;
+}
+
+.card {
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.card .card-header {
+  background-color: #5D5D5D;
+  padding: 15px 45px;
+}
+
+.card .card-header .card-title {
+  font-size: 14px;
+}
+
+.card .card-header .card-icon {
+  background-color: #D9D9D9;
+  border: none;
+  border-radius: 100%;
+  min-width: 50px;
+  width: 50px;
+  height: 50px;
+}
+
+.card .card-header .card-icon img {
+  height: 30px;
+}
+
+.card .card-body {
+  background-color: #CBCBCB;
+}
+
+.card .card-body ul {
+  margin: 0;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-right: 20px;
+}
+
+.card .card-body ul li {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.wise-section {
+  background-color: #9D9D9D;
+}
